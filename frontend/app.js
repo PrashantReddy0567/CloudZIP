@@ -1,4 +1,4 @@
-const PRESIGN_URL = "https://mfc7vfdwred5tslqjkqec4winu0syhdd.lambda-url.ap-south-1.on.aws/";
+const PRESIGN_URL = window.CLOUDZIP_CONFIG?.presignApiUrl?.trim();
 
 const form = document.getElementById("uploadForm");
 const uploadBox = document.querySelector(".upload-box");
@@ -56,6 +56,10 @@ form.addEventListener("submit", async (e) => {
   const file = fileInput.files[0];
   if (!file) {
     setMsg("Pick an image first.", "err");
+    return;
+  }
+  if (!PRESIGN_URL) {
+    setMsg("Upload API is not configured. Set presignApiUrl in config.js.", "err");
     return;
   }
 

@@ -1,0 +1,10 @@
+# Local browser configuration may contain deployment-specific URLs.
+frontend/config.js
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
