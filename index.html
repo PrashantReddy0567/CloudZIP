@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CloudZIP — Compress Images Online</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-cloud">Cloud</span><span class="logo-zip">ZIP</span>
+        </div>
+        <div class="nav-badge">AWS S3 + Lambda</div>
+      </div>
+    </header>
+
+    <main class="container">
+      <p class="breadcrumbs">Compress IMAGE &gt; CloudZIP</p>
+      <h1>CloudZIP</h1>
+      <p class="subtitle">
+        Pick an image to upload straight to your S3 input bucket and trigger processing.
+      </p>
+
+      <form id="uploadForm" class="upload-box">
+        <label class="btn-select" for="fileInput">
+          Select image
+          <input type="file" id="fileInput" accept="image/*" required />
+        </label>
+
+        <p class="drop-text" id="fileStatus">or drop images here</p>
+
+        <button type="submit" id="uploadBtn" class="btn-submit" disabled>
+          Upload Image
+        </button>
+      </form>
+
+      <p id="msg" class="msg-box" role="status" aria-live="polite"></p>
+    </main>
+
+    <footer class="footer">
+      <p>© CloudZIP 2026 — Your Image Compressor</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
